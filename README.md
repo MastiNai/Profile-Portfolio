@@ -18,8 +18,8 @@ HTML5, CSS3 and vanilla JavaScript. The site is static and does not require a ba
 ## Run Locally
 
 ```bash
-git clone https://github.com/MastiNai/Portfolio.git
-cd Portfolio
+git clone https://github.com/MastiNai/Profile-Portfolio.git
+cd Profile-Portfolio
 ```
 
 Open `index.html` in a modern browser, or use a local static server:
