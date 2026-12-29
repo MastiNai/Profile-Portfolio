@@ -1,0 +1,46 @@
+1:"$Sreact.fragment"
+2:"/Profile-Portfolio/_next/static/chunks/0lzgnuofdtagt.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:I[52578,["$2"],"default"]
+e:"/Profile-Portfolio/_next/static/chunks/20q-7gpuyd3s-.js"
+f:I[51531,["$2","$e"],"Header"]
+10:I[22016,["$2","$e"],""]
+11:I[51531,["$2","$e"],"ProjectVisual"]
+1f:"ViewportBoundary"
+20:I[97367,["$2"],"$1f"]
+21:"MetadataBoundary"
+22:I[97367,["$2"],"$21"]
+23:"$Sreact.suspense"
+:HL["/Profile-Portfolio/_next/static/chunks/382vcfmxm9u-4.css","style"]
+7:X
+a:X
+a:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Lf",null,{}],["$","main",null,{"id":"main","className":"wrap detail","children":[["$","$L10",null,{"className":"back","href":"/#projects","data-guide":"Return to all six project case studies","children":"← All projects"}],["$","p",null,{"className":"eyebrow","children":["Data"," / Case study"]}],["$","h1",null,{"children":"Stock Portfolio Dashboard"}],["$","p",null,{"className":"lead","children":"An interactive analytics dashboard for holdings, unrealized P&L, allocation and historical portfolio estimates."}],["$","div",null,{"className":"tags","children":[["$","span","Python",{"children":"Python"}],["$","span","Streamlit",{"children":"Streamlit"}],["$","span","pandas",{"children":"pandas"}],["$","span","Plotly",{"children":"Plotly"}]]}],["$","div",null,{"className":"detail-hero","children":["$","$L11",null,{"project":{"slug":"stock-dashboard","title":"Stock Portfolio Dashboard","category":"Data","description":"An interactive analytics dashboard for holdings, unrealized P&L, allocation and historical portfolio estimates.","stack":["Python","Streamlit","pandas","Plotly"],"repo":"stock-portfolio-Dashboard","status":"Offline demo tested","visual":"stock","problem":"Make portfolio composition and performance easier to understand from manually entered or imported holdings.","architecture":["Streamlit interface","DataFrame calculations","Plotly charts","Optional yfinance quotes"],"features":["CSV import and local holding management","Cost basis and unrealized P&L calculations","Sector and stock allocation charts"],"verification":"Unit tests and Streamlit app tests passed in offline mode with fictional holdings. Live quote access has not been verified. Historical estimates assume current holdings; this is not broker-level transaction history.","next":["Add transaction ledger and realized returns","Add cached quote retrieval with data freshness indicators","Expand import validation and automated tests"]}}]}],["$","div",null,{"className":"detail-grid","children":[["$","article",null,{"className":"prose","children":[["$","h2",null,{"children":"The problem"}],["$","p",null,{"children":"Make portfolio composition and performance easier to understand from manually entered or imported holdings."}],["$","h2",null,{"children":"Architecture"}],["$","ol",null,{"className":"architecture","children":["$L12","$L13","$L14","$L15"]}],"$L16","$L17","$L18","$L19","$undefined"]}],"$L1a"]}]]}],"$L1b"],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"stock-dashboard","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Profile-Portfolio/_next/static/chunks/382vcfmxm9u-4.css","precedence":"next"}],["$","script","script-0",{"src":"/Profile-Portfolio/_next/static/chunks/0lzgnuofdtagt.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L5",null,{}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Stock Portfolio Dashboard | Mohammad Sami"}],["$","meta","1",{"name":"description","content":"An interactive analytics dashboard for holdings, unrealized P&L, allocation and historical portfolio estimates."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"property":"og:title","content":"Mohammad Sami | Developer Portfolio"}],["$","meta","4",{"property":"og:description","content":"Full-stack software projects, engineering case studies and experience."}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"Mohammad Sami | Developer Portfolio"}],["$","meta","8",{"name":"twitter:description","content":"Full-stack software projects, engineering case studies and experience."}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"u":"$@25","b":"Npyka9k-qzWj-r6MnsLxK"}
+26:I[51531,["$2","$e"],"Icon"]
+27:I[51531,["$2","$e"],"Footer"]
+28:I[97367,["$2"],"OutletBoundary"]
+12:["$","li","Streamlit interface",{"children":"Streamlit interface"}]
+13:["$","li","DataFrame calculations",{"children":"DataFrame calculations"}]
+14:["$","li","Plotly charts",{"children":"Plotly charts"}]
+15:["$","li","Optional yfinance quotes",{"children":"Optional yfinance quotes"}]
+16:["$","h2",null,{"children":"What it does"}]
+17:["$","ul",null,{"children":[["$","li","CSV import and local holding management",{"children":"CSV import and local holding management"}],["$","li","Cost basis and unrealized P&L calculations",{"children":"Cost basis and unrealized P&L calculations"}],["$","li","Sector and stock allocation charts",{"children":"Sector and stock allocation charts"}]]}]
+18:["$","h2",null,{"children":"Next steps"}]
+19:["$","ul",null,{"children":[["$","li","Add transaction ledger and realized returns",{"children":"Add transaction ledger and realized returns"}],["$","li","Add cached quote retrieval with data freshness indicators",{"children":"Add cached quote retrieval with data freshness indicators"}],["$","li","Expand import validation and automated tests",{"children":"Expand import validation and automated tests"}]]}]
+1a:["$","aside",null,{"className":"detail-side","children":[["$","span",null,{"className":"eyebrow","children":"Verification"}],["$","h3",null,{"children":"Offline demo tested"}],["$","p",null,{"children":"Unit tests and Streamlit app tests passed in offline mode with fictional holdings. Live quote access has not been verified. Historical estimates assume current holdings; this is not broker-level transaction history."}],["$","a",null,{"className":"button primary","href":"https://github.com/MastiNai/stock-portfolio-Dashboard","target":"_blank","rel":"noreferrer","data-guide":"Read the repository code and setup instructions","children":["View repository ",["$","$L26",null,{"name":"external"}]]}],["$","p",null,{"className":"fine-print","children":"See the repository README for setup instructions. No hosted application is claimed."}]]}]
+1b:["$","$L27",null,{}]
+1c:["$","script","script-0",{"src":"/Profile-Portfolio/_next/static/chunks/20q-7gpuyd3s-.js","async":true}]
+1d:["$","$L28",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
+7:300
+29:null
+25:true
+7:C
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+24:"$undefined"
+1e:"$undefined"

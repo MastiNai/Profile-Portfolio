@@ -1,0 +1,48 @@
+1:"$Sreact.fragment"
+2:"/Profile-Portfolio/_next/static/chunks/0lzgnuofdtagt.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:I[52578,["$2"],"default"]
+e:"/Profile-Portfolio/_next/static/chunks/20q-7gpuyd3s-.js"
+f:I[51531,["$2","$e"],"Header"]
+10:I[22016,["$2","$e"],""]
+11:I[51531,["$2","$e"],"ProjectVisual"]
+21:"ViewportBoundary"
+22:I[97367,["$2"],"$21"]
+23:"MetadataBoundary"
+24:I[97367,["$2"],"$23"]
+25:"$Sreact.suspense"
+:HL["/Profile-Portfolio/_next/static/chunks/382vcfmxm9u-4.css","style"]
+7:X
+a:X
+a:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Lf",null,{}],["$","main",null,{"id":"main","className":"wrap detail","children":[["$","$L10",null,{"className":"back","href":"/#projects","data-guide":"Return to all six project case studies","children":"← All projects"}],["$","p",null,{"className":"eyebrow","children":["Desktop"," / Case study"]}],["$","h1",null,{"children":"Auto Engager Tool"}],["$","p",null,{"className":"lead","children":"A Python workspace for previewing search results and preparing manually reviewed social-media reply drafts."}],["$","div",null,{"className":"tags","children":[["$","span","Python",{"children":"Python"}],["$","span","Tkinter",{"children":"Tkinter"}],["$","span","X API",{"children":"X API"}]]}],["$","div",null,{"className":"detail-hero","children":["$","$L11",null,{"project":{"slug":"auto-engager","title":"Auto Engager Tool","category":"Desktop","description":"A Python workspace for previewing search results and preparing manually reviewed social-media reply drafts.","stack":["Python","Tkinter","X API"],"repo":"Auto-Engager-Tool","status":"Offline demo tested","visual":"engager","problem":"Create a safe local workflow for finding relevant posts and reviewing draft replies before any manual use.","architecture":["Tkinter / CLI interface","Query validation","Offline demo fixtures","Optional read-only X search"],"features":["Offline searchable sample posts","Prepare and copy a reply draft","Open a selected post for manual review"],"verification":"Offline CLI and three unit tests passed. Live search needs compatible X API access and has not been verified. No automatic posting, likes, follows or reposts.","next":["Add accessible review and search filters","Improve error handling and mock API tests","Review original repository licensing before redistribution"],"attribution":"Adapted from code by Aditya Kumar Sah. Original-source attribution is retained; redistribution license has not been established."}}]}],["$","div",null,{"className":"detail-grid","children":[["$","article",null,{"className":"prose","children":[["$","h2",null,{"children":"The problem"}],["$","p",null,{"children":"Create a safe local workflow for finding relevant posts and reviewing draft replies before any manual use."}],["$","h2",null,{"children":"Architecture"}],["$","ol",null,{"className":"architecture","children":["$L12","$L13","$L14","$L15"]}],"$L16","$L17","$L18","$L19",["$L1a","$L1b"]]}],"$L1c"]}]]}],"$L1d"],["$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"auto-engager","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Profile-Portfolio/_next/static/chunks/382vcfmxm9u-4.css","precedence":"next"}],["$","script","script-0",{"src":"/Profile-Portfolio/_next/static/chunks/0lzgnuofdtagt.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L5",null,{}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Auto Engager Tool | Mohammad Sami"}],["$","meta","1",{"name":"description","content":"A Python workspace for previewing search results and preparing manually reviewed social-media reply drafts."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"property":"og:title","content":"Mohammad Sami | Developer Portfolio"}],["$","meta","4",{"property":"og:description","content":"Full-stack software projects, engineering case studies and experience."}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"Mohammad Sami | Developer Portfolio"}],["$","meta","8",{"name":"twitter:description","content":"Full-stack software projects, engineering case studies and experience."}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"u":"$@27","b":"Npyka9k-qzWj-r6MnsLxK"}
+28:I[51531,["$2","$e"],"Icon"]
+29:I[51531,["$2","$e"],"Footer"]
+2a:I[97367,["$2"],"OutletBoundary"]
+12:["$","li","Tkinter / CLI interface",{"children":"Tkinter / CLI interface"}]
+13:["$","li","Query validation",{"children":"Query validation"}]
+14:["$","li","Offline demo fixtures",{"children":"Offline demo fixtures"}]
+15:["$","li","Optional read-only X search",{"children":"Optional read-only X search"}]
+16:["$","h2",null,{"children":"What it does"}]
+17:["$","ul",null,{"children":[["$","li","Offline searchable sample posts",{"children":"Offline searchable sample posts"}],["$","li","Prepare and copy a reply draft",{"children":"Prepare and copy a reply draft"}],["$","li","Open a selected post for manual review",{"children":"Open a selected post for manual review"}]]}]
+18:["$","h2",null,{"children":"Next steps"}]
+19:["$","ul",null,{"children":[["$","li","Add accessible review and search filters",{"children":"Add accessible review and search filters"}],["$","li","Improve error handling and mock API tests",{"children":"Improve error handling and mock API tests"}],["$","li","Review original repository licensing before redistribution",{"children":"Review original repository licensing before redistribution"}]]}]
+1a:["$","h2",null,{"children":"Attribution"}]
+1b:["$","p",null,{"children":"Adapted from code by Aditya Kumar Sah. Original-source attribution is retained; redistribution license has not been established."}]
+1c:["$","aside",null,{"className":"detail-side","children":[["$","span",null,{"className":"eyebrow","children":"Verification"}],["$","h3",null,{"children":"Offline demo tested"}],["$","p",null,{"children":"Offline CLI and three unit tests passed. Live search needs compatible X API access and has not been verified. No automatic posting, likes, follows or reposts."}],["$","a",null,{"className":"button primary","href":"https://github.com/MastiNai/Auto-Engager-Tool","target":"_blank","rel":"noreferrer","data-guide":"Read the repository code and setup instructions","children":["View repository ",["$","$L28",null,{"name":"external"}]]}],["$","p",null,{"className":"fine-print","children":"See the repository README for setup instructions. No hosted application is claimed."}]]}]
+1d:["$","$L29",null,{}]
+1e:["$","script","script-0",{"src":"/Profile-Portfolio/_next/static/chunks/20q-7gpuyd3s-.js","async":true}]
+1f:["$","$L2a",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
+7:300
+2b:null
+27:true
+7:C
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+26:"$undefined"
+20:"$undefined"

@@ -1,48 +1,57 @@
-# Mohammad Sami — Developer Portfolio
+# Mohammad Sami — Profile Portfolio
 
-A responsive personal portfolio website showcasing software engineering projects, technical skills, education and professional experience. Built as a self-contained front-end experience with interactive components and project architecture walkthroughs.
+A responsive developer portfolio built with Next.js, TypeScript and React. It features six project case studies, current and past employment, education, technical skills, engineering notes, a print-ready Resume, an expandable local search, public GitHub activity, and an interactive portfolio terminal.
 
-## Highlights
+## Features
 
-- Responsive landing page and navigation.
-- Professional experience, education and certifications.
-- Full-stack project showcases with engineering deep-dive dialogs.
-- Filterable technical skills and computer science foundations.
-- Interactive terminal-style interface for exploring portfolio sections.
-- Résumé request dialog and contact options.
+- Filterable project cards with subtle velocity-responsive motion.
+- Dedicated case studies covering architecture, implementation, verification and next steps.
+- Expandable search: projects, skills, experience, articles and pages; keyboard shortcuts and local content index.
+- Optional Tap Guide: hover/focus hints and touch-friendly guidance.
+- Responsive desktop and mobile layouts, including reduced-motion support.
+- Clickable professional contact links and print-ready Resume.
+- Static export with no server or database required.
 
-## Technology Stack
+## Local development
 
-HTML5, CSS3 and vanilla JavaScript. The site is static and does not require a backend, database or build framework.
-
-## Run Locally
-
-```bash
-git clone https://github.com/MastiNai/Profile-Portfolio.git
-cd Profile-Portfolio
-```
-
-Open `index.html` in a modern browser, or use a local static server:
+Requires Node.js 20.9+ and npm.
 
 ```bash
-python -m http.server 8000
+npm ci
+npm run dev
 ```
 
-Visit `http://localhost:8000`.
+Open http://localhost:3000.
 
-## Project Structure
+## Build and verify
 
-```text
-Portfolio/
-├── index.html    # Layout, styling and interactive behavior
-├── profile.jpg   # Profile image asset
-└── README.md
+```bash
+npm run build
+npm run typecheck
 ```
 
-## Deployment
+The root-path build is generated in `out/`. To preview it, run `python -m http.server 8123 --bind 127.0.0.1 --directory out` and open http://127.0.0.1:8123/.
 
-The website can be hosted on a static hosting service, including GitHub Pages. For GitHub Pages, select the main branch and repository root as the publishing source in the repository settings. No deployment has been performed as part of this documentation update.
+## GitHub Pages
 
-## Design Approach
+The repository includes a prebuilt static export at its root for the `/Profile-Portfolio` base path, with `.nojekyll`. The Next.js source is in `app/`; the original profile image is in `public/`. For GitHub Pages, the publishing source can be configured as main / root. Actual hosting status has not been verified.
 
-The portfolio combines structured professional content with interactive, developer-oriented experiences. It emphasizes clear information architecture, project explanations and accessible navigation across desktop and mobile layouts.
+When updating a published build, generate a repository-path static export. In PowerShell:
+
+```powershell
+$env:NEXT_PUBLIC_BASE_PATH="/Profile-Portfolio"
+npm run build
+Remove-Item Env:NEXT_PUBLIC_BASE_PATH
+```
+
+Copy the contents of `out/` into the repository root and ensure `.nojekyll` remains present. Remove obsolete generated chunks and route export files while preserving source files.
+
+## Usage
+
+- Search: click the search icon or press Ctrl+K / Cmd+K, then type a project, tool, employer or topic.
+- Tap Guide: desktop hover/focus shows hints; on touch, enable the guide pill, tap a highlighted item for help, and tap again to activate.
+- Velocity tilt: pointer-responsive project cards; disabled on touch and with reduced motion.
+- Resume: use Print / save as PDF. The Resume is a draft for review.
+- GitHub activity: fetches public repositories where API access is available and falls back to links if unavailable.
+
+See `TEST-RESULTS.md` for local verification and limitations. All project screenshots/diagrams and statuses are labeled honestly.
